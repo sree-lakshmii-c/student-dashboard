@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Doodles -->
+    <div class="bg">
+        <div class="doodle d1">📚</div>
+        <div class="doodle d2">✏️</div>
+        <div class="doodle d3">📝</div>
+        <div class="doodle d4">🎓</div>
+        <div class="doodle d5">📖</div>
+    </div>
+
+    <div class="container">
+
+        <h1>🎓 Student Dashboard</h1>
+
+        <!-- Attendance -->
+        <div class="card">
+            <h2>📊 Attendance Tracker</h2>
+
+            <input type="number"
+                   id="attendance"
+                   placeholder="Enter Attendance %">
+
+            <button onclick="checkAttendance()">
+                Check
+            </button>
+
+            <p id="attendanceResult"></p>
+        </div>
+
+        <!-- CGPA -->
+        <div class="card">
+            <h2>🎯 CGPA Calculator</h2>
+
+            <input type="number"
+                   id="cgpa"
+                   placeholder="Enter CGPA"
+                   step="0.01">
+
+            <button onclick="showCGPA()">
+                Show
+            </button>
+
+            <p id="cgpaResult"></p>
+        </div>
+
+        <!-- Assignments -->
+        <div class="card">
+            <h2>📝 Assignment Reminders</h2>
+
+            <input type="text"
+                   id="taskInput"
+                   placeholder="Add Assignment">
+
+            <button onclick="addTask()">
+                Add
+            </button>
+
+            <ul id="taskList"></ul>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
